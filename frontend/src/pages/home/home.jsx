@@ -254,65 +254,6 @@ const Home = () => {
         </div>
       </section>
 
-      {/* TRUST / FEATURES STRIP */}
-      <section className="bg-white border-b border-slate-100">
-        <div className="max-w-7xl mx-auto px-5 md:px-10 py-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-
-          {[
-            ["🤖", "AI Smart Matching"],
-            ["⚡", "Instant Alerts"],
-            ["📍", "Location Search"],
-            ["🔐", "Secure Recovery"],
-          ].map(([icon, title]) => (
-            <div key={title} className="flex items-center justify-center gap-3">
-              <span className="text-2xl">{icon}</span>
-              <span className="text-sm font-bold text-slate-700">{title}</span>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* FEATURES */}
-      <section className="py-24 px-5 md:px-10">
-        <div className="max-w-7xl mx-auto">
-
-          <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-teal-600 text-xs font-black tracking-widest uppercase">
-              WHY BACKTOYOU
-            </span>
-
-            <h2 className="text-3xl md:text-4xl font-black text-slate-900 mt-4">
-              More Than Just Lost & Found
-            </h2>
-
-            <p className="text-slate-500 mt-4 leading-relaxed">
-              Powerful technology makes finding and returning lost belongings easier, safer and faster.
-            </p>
-          </div>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {features.map((feature) => (
-              <div
-                key={feature.title}
-                className="group bg-white border border-slate-100 rounded-2xl p-7 hover:border-teal-200 hover:shadow-xl hover:shadow-teal-900/5 transition duration-300"
-              >
-                <div className="w-14 h-14 rounded-2xl bg-teal-50 flex items-center justify-center text-3xl group-hover:scale-110 transition">
-                  {feature.icon}
-                </div>
-
-                <h3 className="text-lg font-bold text-slate-900 mt-6">
-                  {feature.title}
-                </h3>
-
-                <p className="text-sm text-slate-500 leading-relaxed mt-3">
-                  {feature.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* HOW IT WORKS */}
       <section className="bg-[#F0FDFA] py-24 px-5 md:px-10">
         <div className="max-w-7xl mx-auto">
@@ -376,6 +317,14 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      {/* FOOTER */}
+      <footer className="bg-white border-t border-slate-100">
+        <div className="max-w-7xl mx-auto px-5 md:px-10 py-8 flex flex-col md:flex-row items-center justify-between gap-5">
+
+
+        </div>
+      </footer>
 
     </div>
   );
